@@ -1,0 +1,9 @@
+
+Flask>=3.0,<4
+Flask-Cors>=4.0,<7
+pandas
+scikit-learn
+joblib
+requests
+matplotlib
+reportlab

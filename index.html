@@ -1,0 +1,572 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IntelliNanoCare — AI-assisted nano-biosensor early health-risk screening prototype.">
+  <title>INTELLINANOCARE | AI + Nano-Biosensor Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#" onclick="showSection('home');return false;">
+    <img src="assets/intellinanocare-logo.jpeg" alt="IntelliNanoCare Logo" class="brand-icon">
+    <span>INTELLI<span>NANOCARE</span></span>
+  </a>
+
+  <nav id="nav" class="nav">
+    <button type="button" data-section="home" class="active">Home</button>
+    <button type="button" data-section="scan">One-Drop Scan</button>
+    <button type="button" data-section="analysis">AI Analysis</button>
+    <button type="button" data-section="dashboard">Dashboard</button>
+    <button type="button" data-section="monitoring">Monitoring</button>
+    <button type="button" data-section="results">Results</button>
+    <button type="button" data-section="profile">Profile</button>
+    <button type="button" data-section="help">Quick Help</button>
+  </nav>
+
+  <div class="doctor"><span>AR</span> Dr. A. Rao</div>
+  <button class="menu" id="menuBtn" aria-label="Open menu" type="button">☰</button>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="section active">
+  <div class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow-chip">⌁ Nano biosensor + AI health-risk screening platform</div>
+      <h1>One drop of blood.<br><em>Intelligent answers.</em></h1>
+      <p>INTELLINANOCARE demonstrates a proposed nano-biosensor workflow combined with artificial intelligence and data science to present simulated early health-risk patterns for clinical review.</p>
+
+      <div class="actions">
+        <button class="primary" onclick="showSection('dashboard')">▦ Open dashboard</button>
+        <button class="secondary" onclick="showSection('analysis')">♧ Run AI analysis <b>→</b></button>
+      </div>
+
+      <div class="stats">
+        <div><small>BIOMARKERS</small><b>24</b></div>
+        <div><small>DEMO WORKFLOW</small><b>42 s</b></div>
+        <div><small>PROTOTYPE</small><b>AI + Data</b></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <img src="assets/nanobiosensor.png" alt="Nano biosensor and AI medical visualization">
+    </div>
+  </div>
+
+  <div class="content-wrap">
+    <div class="section-title">
+      <div class="eyebrow">HOW INTELLINANOCARE WORKS</div>
+      <h2>From a small blood sample to an AI-assisted health profile</h2>
+      <p>The prototype demonstrates how a clinic-oriented nano-biosensor workflow could collect biomarker signals and send them to data-science models for screening.</p>
+    </div>
+
+    <div class="steps">
+      <article><span>01</span><h3>Blood sampling</h3><p>A small capillary blood sample is represented in the proposed workflow.</p></article>
+      <article><span>02</span><h3>Biomarker detection</h3><p>The concept converts biological information into measurable signal data.</p></article>
+      <article><span>03</span><h3>AI + data science</h3><p>Simulated readings are processed to demonstrate pattern-based screening.</p></article>
+      <article><span>04</span><h3>Clinical review</h3><p>The output can demonstrate how a clinician might review risk indicators.</p></article>
+    </div>
+
+    <div class="section-title inside-title">
+      <div class="eyebrow">INSIDE THE PLATFORM</div>
+      <h2>Sample, analyze, monitor and review in one place</h2>
+    </div>
+
+    <div class="feature-grid">
+      <button onclick="showSection('scan')"><b>◉ One-Drop Scan</b><span>Run the simulated sample workflow.</span></button>
+      <button onclick="showSection('dashboard')"><b>▦ Dashboard</b><span>View sample and system summaries.</span></button>
+      <button onclick="showSection('analysis')"><b>◎ AI Analysis</b><span>Review the completed scan data.</span></button>
+      <button onclick="showSection('monitoring')"><b>◈ Monitoring</b><span>View simulated sensor telemetry.</span></button>
+      <button onclick="showSection('results')"><b>▤ Results</b><span>Review scan history and reports.</span></button>
+      <button onclick="showSection('help')"><b>? Quick Help</b><span>Understand workflow and limitations.</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ONE-DROP SCAN -->
+<section id="scan" class="section">
+  <div class="content-wrap">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">ONE-DROP SCAN</div>
+        <h1>One-Drop Health Scan</h1>
+        <p>Simulated workflow: sample collection → biomarker detection → AI screening.</p>
+      </div>
+      <span class="prototype">⚠ Prototype Mode — values are simulated</span>
+    </div>
+
+    <div class="panel scan-workflow">
+      <div class="panel-head">
+        <div><h3>Scan Workflow</h3><p>Follow each stage as the sample is processed.</p></div>
+        <span class="mini-live">● LIVE</span>
+      </div>
+
+      <div class="pipeline">
+        <div class="pipeline-step active" id="p1"><b>1</b><span>Blood Sample</span></div>
+        <div class="pipeline-step" id="p2"><b>2</b><span>Sensor Activation</span></div>
+        <div class="pipeline-step" id="p3"><b>3</b><span>Signal Detection</span></div>
+        <div class="pipeline-step" id="p4"><b>4</b><span>Signal Processing</span></div>
+        <div class="pipeline-step" id="p5"><b>5</b><span>Feature Extraction</span></div>
+        <div class="pipeline-step" id="p6"><b>6</b><span>AI Analysis</span></div>
+        <div class="pipeline-step" id="p7"><b>7</b><span>Risk Profile</span></div>
+      </div>
+    </div>
+
+    <div class="scan-demo-layout">
+      <div class="panel scan-view-large">
+        <div class="scan-view-head">
+          <div><b>ONE-DROP HEALTH SCAN</b><small>Live nano-biosensor visualization</small></div>
+          <span id="scanLiveBadge">● READY</span>
+        </div>
+
+        <div class="scan-media-large">
+          <div id="scanReadyVisual" class="scan-ready-visual">
+            <img src="assets/nanobiosensor.png" alt="Nano-biosensor">
+            <div>
+              <strong>Ready for one-drop scan</strong>
+              <span>Click Start One-Drop Scan to begin</span>
+            </div>
+          </div>
+
+          <div id="scanVideoWrap" class="scan-video-wrap">
+            <video id="scanVideo" preload="auto" playsinline>
+              <source src="assets/scan-video.mp4" type="video/mp4">
+              Your browser does not support video.
+            </video>
+            <span class="scan-video-label">● LIVE SCAN</span>
+            <span id="scanVideoTime" class="scan-video-time">00:00</span>
+          </div>
+        </div>
+
+        <div class="scan-meter">
+          <div><span>Scanning progress</span><b id="scanPercent">0%</b></div>
+          <div class="meter"><i id="meterBar"></i></div>
+        </div>
+
+        <div class="scan-status-row">
+          <span>● Nano-Biosensor: <b id="sensorState">READY</b></span>
+          <span>⚙ Signal Acquisition: <b id="signalState">STANDBY</b></span>
+          <span>🧠 AI Analysis: <b id="aiState">WAITING</b></span>
+        </div>
+
+        <small id="scanStatus">Ready for one simulated blood drop.</small>
+
+        <button type="button" class="primary full scan-start-large" id="scanBtn">
+          ◌ Start One-Drop Scan
+        </button>
+      </div>
+
+      <aside class="scan-live-side">
+        <div class="panel live-readings-panel">
+          <div class="scan-side-title"><h3>Live Readings</h3><span>● LIVE · 3 SEC</span></div>
+          <div class="live-reading-grid">
+            <div><small>Glucose</small><b id="liveGlucose">—</b><em>mg/dL</em></div>
+            <div><small>Hemoglobin</small><b id="liveHb">—</b><em>g/dL</em></div>
+            <div><small>Blood Viscosity</small><b id="liveVisc">—</b><em>cP</em></div>
+            <div><small>Blood Flow</small><b id="liveFlow">—</b><em>mL/min</em></div>
+          </div>
+        </div>
+
+        <div class="panel live-graph-panel">
+          <div class="scan-side-title"><h3>Live Biomarker Signal</h3><span>New point every 3 sec</span></div>
+          <div class="simple-live-graph">
+            <svg viewBox="0 0 500 220" preserveAspectRatio="none" aria-label="Simulated live biomarker graph">
+              <line x1="0" y1="180" x2="500" y2="180" class="sg"/>
+              <line x1="0" y1="110" x2="500" y2="110" class="sg"/>
+              <line x1="0" y1="40" x2="500" y2="40" class="sg"/>
+              <polyline id="liveScanGraph" points="" class="sl"/>
+            </svg>
+          </div>
+          <div class="graph-axis"><span>Start</span><span>Live readings</span><span>Latest</span></div>
+        </div>
+
+        <div class="panel sensor-live-panel">
+          <div class="scan-side-title"><h3>Sensor Status</h3><span class="sensor-online">ONLINE</span></div>
+          <div class="mini-status"><span>Sample detection</span><b id="liveSampleState">Waiting</b></div>
+          <div class="mini-status"><span>Signal quality</span><b id="liveSignalQuality">—</b></div>
+          <div class="mini-status"><span>AI processing</span><b id="liveAIState">Waiting</b></div>
+          <div class="mini-status"><span>Update interval</span><b>3 seconds</b></div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- The JavaScript should show the completed report here.
+         Do not clear this element when the scan completes. -->
+    <div id="scanResult" class="result-card hidden" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- AI ANALYSIS -->
+<section id="analysis" class="section">
+  <div class="content-wrap">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">AI ANALYSIS</div>
+        <h1>AI Health Risk Analysis</h1>
+        <p>Review the completed scan and generate a simulated screening report.</p>
+      </div>
+    </div>
+
+    <div class="form-grid">
+      <label>Sample ID
+        <input id="sampleId" value="" readonly placeholder="Complete a scan first">
+      </label>
+
+      <label>Patient Age
+        <input id="age" type="number" min="1" max="120" placeholder="Enter patient age" required>
+      </label>
+
+      <label>Scan Completion Time
+        <input id="collectionTime" value="" readonly placeholder="Complete a scan first">
+      </label>
+
+      <label>Patient Gender
+        <select id="gender" required>
+          <option value="">Select gender</option>
+          <option value="Female">Female</option>
+          <option value="Male">Male</option>
+          <option value="Other">Other</option>
+          <option value="Prefer not to say">Prefer not to say</option>
+        </select>
+      </label>
+
+      <label>Glucose (mg/dL)<input id="glucose" type="number" readonly></label>
+      <label>Hemoglobin (g/dL)<input id="hb" type="number" step=".1" readonly></label>
+      <label>Cholesterol (mg/dL)<input id="chol" type="number" readonly></label>
+      <label>CRP (mg/L)<input id="crp" type="number" step=".1" readonly></label>
+      <label>Blood Viscosity (cP)<input id="visc" type="number" step=".1" readonly></label>
+      <label>Blood Flow (mL/min)<input id="flow" type="number" step=".1" readonly></label>
+      <label>SpO₂ (%)<input id="spo2" type="number" readonly></label>
+      <label>Blood pH<input id="ph" type="number" step=".01" readonly></label>
+      <label>RBC Count<input id="rbc" type="number" step=".1" readonly></label>
+      <label>WBC Count<input id="wbc" type="number" step=".1" readonly></label>
+      <label>Platelet Count<input id="platelets" type="number" readonly></label>
+      <label>Creatinine<input id="creatinine" type="number" step=".1" readonly></label>
+      <label>ALT<input id="alt" type="number" readonly></label>
+      <label>AST<input id="ast" type="number" readonly></label>
+      <label>LDL<input id="ldl" type="number" readonly></label>
+      <label>HDL<input id="hdl" type="number" readonly></label>
+
+      <div class="wide section-subheading">
+        <h3>Infection &amp; Inflammation Screening</h3>
+        <p>Enter measured values when available. Unavailable measurements remain blank.</p>
+      </div>
+
+      <label>Neutrophils (%)
+        <input id="neutrophils" type="number" min="0" max="100" step=".1" placeholder="Not measured">
+      </label>
+
+      <label>Lymphocytes (%)
+        <input id="lymphocytes" type="number" min="0" max="100" step=".1" placeholder="Not measured">
+      </label>
+
+      <label>Body Temperature (°C)
+        <input id="temperature" type="number" step=".1" placeholder="Not measured">
+      </label>
+
+      <label>Heart Rate (beats/min)
+        <input id="heartRate" type="number" min="0" step="1" placeholder="Not measured">
+      </label>
+
+      
+<label class="wide">Reported Symptoms
+  <textarea
+    id="symptoms"
+    readonly
+    placeholder="Possible related symptoms and observations will appear based on available readings."
+  ></textarea>
+</label>
+
+    </div>
+
+    <button class="primary full" id="analysisBtn">↻ Run AI Analysis</button>
+
+    <div id="analysisOutput" class="analysis-output"></div>
+
+    <div id="additionalTests" class="panel" style="margin-top:20px">
+      <div class="panel-head">
+        <div>
+          <h3>Additional Tests to Discuss With Your Doctor</h3>
+          <p>Follow-up guidance based on available measurements.</p>
+        </div>
+        <span class="prototype">Clinical review</span>
+      </div>
+
+      <div id="additionalTestsList">Run AI Analysis to view follow-up guidance.</div>
+
+      <div class="notice">
+        This is an academic prototype. Suggested tests require clinician review.
+        Missing measurements are not assumed to be normal.
+      </div>
+    </div>
+
+    <div id="infectionSummary" class="panel hidden" aria-live="polite">
+      <div class="panel-head">
+        <div>
+          <h3>Infection &amp; Inflammation Indicators</h3>
+          <p>Summary based only on available scan and laboratory data.</p>
+        </div>
+        <span class="prototype">Prototype screening</span>
+      </div>
+
+      <div id="infectionSummaryContent">
+        <p>Complete a scan and run AI Analysis to generate this summary.</p>
+      </div>
+
+      <div class="notice">
+        This summary is not a diagnosis. Simulated scan measurements cannot identify
+        a specific bacterium, virus, or infection. Missing measurements must not
+        be estimated or treated as normal.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="section">
+  <div class="content-wrap">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">DASHBOARD</div>
+        <h1>Health intelligence at a glance</h1>
+        <p>Overview of sample throughput, alerts and prototype model status.</p>
+      </div>
+      <span class="live-dot">● LIVE PROTOTYPE</span>
+    </div>
+
+    <div class="kpis">
+      <div><small>ACTIVE NANO SENSORS</small><b>7 / 8</b><span>One simulated sensor offline</span></div>
+      <div><small>SAMPLES ANALYZED</small><b id="samplesAnalyzed">29</b><span>Prototype sample count</span></div>
+      <div><small>BIOMARKERS TRACKED</small><b>24</b><span>Demonstration panel</span></div>
+      <div><small>LATEST AI RISK</small><b id="latestRisk">—</b><span>Latest screening score</span></div>
+    </div>
+
+    <div class="dashboard-grid">
+      <div class="panel chart-panel">
+        <div class="panel-head">
+          <div><h3>Biomarker trend — last 7 days</h3><p>Illustrative sensor-stream trend</p></div>
+          <span class="mini-live">● LIVE</span>
+        </div>
+        <canvas id="trendChart"></canvas>
+      </div>
+
+      <div class="panel chart-panel">
+        <div class="panel-head">
+          <div><h3>Samples processed this week</h3><p>Illustrative daily throughput</p></div>
+        </div>
+        <canvas id="sampleChart"></canvas>
+      </div>
+    </div>
+
+    <div class="dashboard-grid lower">
+      <div class="panel">
+        <div class="panel-head">
+          <div><h3>⚠ Recent alerts</h3><p>System and sensor events</p></div>
+        </div>
+        <div id="alertList" class="alert-list"></div>
+        <button class="text-button" onclick="showSection('monitoring')">View monitoring →</button>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <div><h3>◉ Prototype model information</h3><p>Demonstration status</p></div>
+          <span class="ai-live">●</span>
+        </div>
+        <div class="metric"><span>Screening workflow</span><i style="width:100%"></i></div>
+        <div class="metric"><span>Sensor data quality</span><i id="qualityBar" style="width:90%"></i></div>
+        <button class="primary full" onclick="showSection('analysis')">↻ Run a new analysis</button>
+      </div>
+    </div>
+
+    <div class="overview-head">
+      <div><div class="eyebrow">ONE-DROP INTELLIGENCE OVERVIEW</div><h2>Latest screening insights</h2></div>
+      <span>● SIMULATED SENSOR STREAM</span>
+    </div>
+
+    <div class="overview-grid">
+      <div class="overview-card"><small>LATEST SCAN</small><b id="latestScan">No scan yet</b><span>Current session</span><button class="small-button" onclick="showSection('results')">View Scan</button></div>
+      <div class="overview-card"><small>AI RISK PROFILE</small><b id="dashRisk">Awaiting scan</b><div class="mini-progress"><i style="width:0%"></i></div><span>Screening score</span></div>
+      <div class="overview-card"><small>BLOOD VISCOSITY</small><b id="dashViscosity">—</b><span>Simulated reading</span></div>
+      <div class="overview-card"><small>BLOOD FLOW RATE</small><b id="dashFlow">—</b><span>Simulated reading</span></div>
+      <div class="overview-card"><small>BIOMARKER STATUS</small><b>Demo</b><span>Not clinical measurements</span></div>
+      <div class="overview-card"><small>SENSOR STATUS</small><b class="sensor-active">Simulated</b><span>Prototype mode</span></div>
+    </div>
+
+    <div class="dashboard-footer">
+      <span>Ready to demonstrate a new sample?</span>
+      <button class="primary" onclick="showSection('scan')">Start New Scan</button>
+    </div>
+  </div>
+</section>
+
+<!-- MONITORING -->
+<section id="monitoring" class="section">
+  <div class="content-wrap">
+    <div class="page-head">
+      <div><div class="eyebrow">MONITORING</div><h1>Live sensor monitoring</h1><p>Simulated telemetry updates during the demonstration.</p></div>
+    </div>
+
+    <div class="kpis monitor-kpis">
+      <div><small>NANO SIGNAL STRENGTH</small><b id="mSignal">90%</b><i id="mSignalBar" style="width:90%"></i></div>
+      <div><small>HEART RATE</small><b id="mHeart">74 bpm</b><i style="width:74%"></i></div>
+      <div><small>BLOOD OXYGEN</small><b id="mSpo2">98%</b><i style="width:98%"></i></div>
+      <div><small>SKIN TEMPERATURE</small><b id="mTemp">36.8 °C</b><i style="width:88%"></i></div>
+      <div><small>BLOOD pH</small><b id="mPh">7.40</b></div>
+    </div>
+
+    <div class="panel telemetry">
+      <div class="panel-head">
+        <div><h3>Live telemetry — primary sensor NB-01</h3><p>Illustrative readings over time</p></div>
+        <span class="mini-live">● LIVE <button id="pauseTelemetry" class="tiny-button" type="button">Ⅱ Pause</button></span>
+      </div>
+      <canvas id="telemetryChart"></canvas>
+    </div>
+
+    <div class="monitor-grid">
+      <div class="panel">
+        <div class="panel-head"><div><h3>Nano-biosensor fleet status</h3><p>Eight prototype sensor modules</p></div></div>
+        <div id="sensorGrid" class="sensor-grid"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><div><h3>Alert feed</h3><p>Latest platform events</p></div></div>
+        <div id="monitorAlerts"></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <div><h3>Real-Time Nano-Biosensor Parameters</h3><p>Simulated clinic monitoring stream</p></div>
+        <span class="mini-live">● LIVE · 3 SEC</span>
+      </div>
+      <div class="parameter-grid" id="parameterGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results" class="section">
+  <div class="content-wrap">
+    <div class="page-head">
+      <div><div class="eyebrow">RESULTS</div><h1>Results &amp; scan history</h1><p>Review completed prototype screening runs.</p></div>
+      <button class="secondary" id="exportBtn" type="button">↧ Export Results</button>
+    </div>
+
+    <div class="kpis">
+      <div><small>TOTAL ANALYSES</small><b id="totalAnalyses">0</b><span>Saved in browser</span></div>
+      <div><small>LOW RISK</small><b id="lowCount">0</b><span>Prototype classifications</span></div>
+      <div><small>REVIEW</small><b id="reviewCount">0</b><span>Moderate/high classifications</span></div>
+      <div><small>NEW THIS SESSION</small><b id="newSessionCount">0</b><span>Current session</span></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <div><h3>Analysis history</h3><p>Prototype screening history</p></div>
+        <div class="filters">
+          <button class="filter active" data-filter="All" type="button">All</button>
+          <button class="filter" data-filter="Low" type="button">Low</button>
+          <button class="filter" data-filter="Moderate" type="button">Moderate</button>
+          <button class="filter" data-filter="High" type="button">High</button>
+        </div>
+      </div>
+      <div id="history" class="history"></div>
+    </div>
+
+    <div class="panel">
+      <h3>Comprehensive AI Health Risk Profile</h3>
+      <p>Summary of the simulated multi-parameter screening workflow.</p>
+      <div class="risk-profile">
+        <div><b>Overall Risk Overview</b><strong id="overallRisk">Awaiting scan</strong></div>
+        <div class="risk-meter"><i id="overallRiskBar" style="width:0%"></i></div>
+        <p id="riskAdvice">Complete a scan to display a prototype screening summary.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROFILE -->
+<section id="profile" class="section">
+  <div class="content-wrap">
+    <div class="page-head">
+      <div><div class="eyebrow">PROFILE</div><h1>Clinic profile</h1><p>Demonstration user details and preferences.</p></div>
+    </div>
+
+    <div class="profile-grid">
+      <div class="panel profile-card">
+        <div class="avatar">AR</div>
+        <h2>Dr. Ananya Rao <span>●</span></h2>
+        <p>Clinical Lead · IntelliNanoCare Network</p>
+        <button class="blood" type="button">◌ Blood type O+</button>
+        <hr>
+        <div class="profile-stat"><span>Member since</span><b>Mar 2024</b></div>
+        <div class="profile-stat"><span>Samples screened</span><b>Demo data</b></div>
+        <div class="profile-stat"><span>Analyses run</span><b>Demo data</b></div>
+      </div>
+
+      <div class="panel">
+        <h3>Personal &amp; clinical details</h3>
+        <p>Demonstration profile for the prototype.</p>
+        <div class="form-grid">
+          <label>Full name<input value="Dr. Ananya Rao"></label>
+          <label>Role<input value="Clinical Lead"></label>
+          <label>Email<input value="ananya.rao@intellinanocare.health"></label>
+          <label>Phone<input value="+91 95687 26578"></label>
+          <label>Date of birth<input value="12-06-1984"></label>
+          <label>Blood type<input value="O+"></label>
+          <label class="wide">Known conditions<textarea>None reported in this demonstration profile.</textarea></label>
+        </div>
+        <div class="notice">ⓘ Demo environment — profile information is illustrative.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK HELP -->
+<section id="help" class="section">
+  <div class="content-wrap">
+    <div class="page-head">
+      <div><div class="eyebrow">QUICK HELP</div><h1>Quick Help</h1><p>Understand the workflow and prototype limitations.</p></div>
+    </div>
+
+    <div class="help-grid">
+      <details open>
+        <summary>How does One-Drop Scan work?</summary>
+        <p>The interface demonstrates a proposed blood-sample workflow. Simulated readings update during scanning, followed by a demonstration screening profile.</p>
+      </details>
+      <details>
+        <summary>Why do readings update every 3 seconds?</summary>
+        <p>The interval makes the simulated stream easier to follow during a project demonstration.</p>
+      </details>
+      <details>
+        <summary>How can this help clinics?</summary>
+        <p>The concept explores how compact sensing and data analysis could support early screening. Real clinical use would require validated testing and clinician oversight.</p>
+      </details>
+      <details>
+        <summary>Does this prototype diagnose disease?</summary>
+        <p>No. This academic prototype uses simulated readings and a demonstration scoring model. It is not clinically validated and must not be used for medical decisions.</p>
+      </details>
+    </div>
+
+    <div class="clinic-note">
+      <b>Presentation statement</b>
+      <p>“IntelliNanoCare explores AI-assisted early health-risk screening from a proposed small blood-sample workflow, with the aim of supporting timely clinical evaluation.”</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  INTELLINANOCARE · AI + nano-biosensor screening prototype · For academic demonstration only
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
